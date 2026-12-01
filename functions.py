@@ -1,5 +1,5 @@
-def read_lines():
-    with open("input.txt") as file:
+def read_lines(path="input.txt"):
+    with open(path) as file:
         return file.readlines()
 
 
