@@ -36,4 +36,4 @@ for i in range(3):
     top_ids.append(highest_id)
     print(f"ID: {highest_id} | Count: {highest_count}")
 
-print(top_ids[0] * top_ids[1] * top_ids[2])
+print(top_ids[0] * top_ids[1] * top_ids[2])  # 136246968
